@@ -1,17 +1,17 @@
 {
   "schema": "qrscan-vscode-publish-stage/1",
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-  "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717",
+  "revision": "750a664eb0e571ab7006ed112a53990e8e860ffe",
   "extension": "qrcode-ai-com.qrcode-barcode-scanner",
-  "version": "0.1.7",
-  "vsix": "qrcode-barcode-scanner-0.1.7.vsix",
-  "bytes": 1150119,
-  "sha256": "edf1014471fea26d4ba08c7aa8dc25512e4f14fa1d561d4d493cca7f28fb1fea",
+  "version": "0.1.8",
+  "vsix": "qrcode-barcode-scanner-0.1.8.vsix",
+  "bytes": 1182620,
+  "sha256": "5e281766e9083cd7e320400ebf585cf82bad6fdd6922704d963f3782fc514c7d",
   "node": "24",
   "files": {
     ".github/workflows/vscode-publish.yml": "2c6affc3749a2ab8cf05ada07aca8e0a768f8a0d18fd5b5dbc110ab93eb25327",
     "vscode/package.json": "657e6f0043176c4852a941395a5448c48db5421cf8f00d47bc02654e5593efac",
     "vscode/package-lock.json": "97141bf3381009c751955598bc48f7427c0b2c16d7ca8f59fea320320523c37d",
-    "vscode/README.md": "5cb030e6532a9fc894c9b32fdf0ade8071da90bcc4bb2ddafa74b16fade089f1"
+    "vscode/README.md": "8acdf622dfc4751cc4e59c521e70b5016906c6a8c0899cd065a46115d787dd0c"
   }
 }
